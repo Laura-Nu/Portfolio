@@ -123,7 +123,7 @@ export default function Home() {
       </Column>
 
       {/* Projects destacados */}
-      <Projects range={[1]} />
+      <Projects range={[1]} columns="2" />
 
       {/* Contacto */}
       <Mailchimp />

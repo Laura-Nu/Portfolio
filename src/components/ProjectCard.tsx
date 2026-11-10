@@ -14,6 +14,7 @@ import {
 interface ProjectCardProps {
   href: string;
   priority?: boolean;
+  compact?: boolean;
   images: string[];
   title: string;
   content: string;
@@ -24,6 +25,7 @@ interface ProjectCardProps {
 
 export const ProjectCard: React.FC<ProjectCardProps> = ({
   href,
+  compact = false,
   images = [],
   title,
   content,
@@ -34,10 +36,10 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
   const isVideo = (src: string) => /\.(mp4|webm|mov|m4v)(\?.*)?$/i.test(src);
 
   return (
-    <Column fillWidth gap="m">
+    <Column fillWidth gap="m" minWidth={0}>
       <Carousel
         aspectRatio="16 / 9"
-        sizes="(max-width: 960px) 100vw, 960px"
+        sizes={compact ? "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 480px" : "(max-width: 960px) 100vw, 960px"}
         items={images.map((image) => {
           if (isVideo(image)) {
             return {
@@ -61,22 +63,23 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
         })}
       />
       <Flex
+        direction={compact ? "column" : "row"}
         s={{ direction: "column" }}
         fillWidth
         paddingX="s"
         paddingTop="12"
         paddingBottom="24"
-        gap="l"
+        gap={compact ? "m" : "l"}
       >
         {title && (
-          <Flex flex={5}>
-            <Heading as="h2" wrap="balance" variant="heading-strong-xl">
+          <Flex flex={compact ? undefined : 5}>
+            <Heading as="h2" wrap="balance" variant={compact ? "heading-strong-l" : "heading-strong-xl"}>
               {title}
             </Heading>
           </Flex>
         )}
         {(avatars?.length > 0 || description?.trim() || content?.trim()) && (
-          <Column flex={7} gap="16">
+          <Column flex={compact ? undefined : 7} gap="16">
             {avatars?.length > 0 && <AvatarGroup avatars={avatars} size="m" reverse />}
             {description?.trim() && (
               <Text wrap="balance" variant="body-default-s" onBackground="neutral-weak">
