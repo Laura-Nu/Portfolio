@@ -20,7 +20,7 @@ import { Posts } from "@/components/research/Posts";
 import { ShareSection } from "@/components/research/ShareSection";
 
 export async function generateStaticParams(): Promise<{ slug: string }[]> {
-  const posts = getPosts(["src", "app", "research", "posts"]);
+  const posts = getPosts(["src", "app", "research", "papers"]);
   return posts.map((post) => ({
     slug: post.slug,
   }));
@@ -36,7 +36,7 @@ export async function generateMetadata({
     ? routeParams.slug.join("/")
     : routeParams.slug || "";
 
-  const posts = getPosts(["src", "app", "research", "posts"]);
+  const posts = getPosts(["src", "app", "research", "papers"]);
   let post = posts.find((post) => post.slug === slugPath);
 
   if (!post) return {};
@@ -56,7 +56,7 @@ export default async function Research({ params }: { params: Promise<{ slug: str
     ? routeParams.slug.join("/")
     : routeParams.slug || "";
 
-  let post = getPosts(["src", "app", "research", "posts"]).find((post) => post.slug === slugPath);
+  let post = getPosts(["src", "app", "research", "papers"]).find((post) => post.slug === slugPath);
 
   if (!post) {
     notFound();
@@ -84,7 +84,7 @@ export default async function Research({ params }: { params: Promise<{ slug: str
           />
           <Column maxWidth="s" gap="16" horizontal="center" align="center">
             <SmartLink href="/research">
-              <Text variant="label-strong-m">Research</Text>
+              <Text variant="label-strong-m">{research.label}</Text>
             </SmartLink>
             <Heading variant="display-strong-m">{post.metadata.title}</Heading>
           </Column>
@@ -121,7 +121,7 @@ export default async function Research({ params }: { params: Promise<{ slug: str
           <Column fillWidth gap="40" horizontal="center" marginTop="40">
             <Line maxWidth="40" />
             <Heading as="h2" variant="heading-strong-xl" marginBottom="24">
-              Recent posts
+              More papers
             </Heading>
             <Posts exclude={[post.slug]} range={[1, 2]} columns="2" thumbnail direction="column" />
           </Column>

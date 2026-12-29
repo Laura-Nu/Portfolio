@@ -128,6 +128,7 @@ export default function About() {
                 <IconButton
                   href={about.document.link}
                   download
+                  aria-label={about.document.label}
                   data-border="rounded"
                   variant="secondary"
                   icon="chevronRight"

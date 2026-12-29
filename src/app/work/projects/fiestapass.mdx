@@ -1,0 +1,46 @@
+---
+title: "FiestaPass - Cashless Event Operations"
+publishedAt: "2026-12-29"
+summary: "Event operations MVP combining an organizer dashboard, attendee and POS mobile apps, NFC wristband workflows, balances, sales, and memberships."
+images:
+  - "/images/projects/fiestapass/cover.svg"
+team:
+  - name: "Laura Nuñez"
+    role: "Full Stack Developer"
+    avatar: "/images/avatar.png"
+    linkedIn: "https://www.linkedin.com/in/maria-laura-nunez-jaillita/"
+---
+
+## Overview
+
+FiestaPass is a BLOKIS product for cashless event operations. It combines an organizer dashboard, a public landing page, an attendee app, a point-of-sale app, and a shared API, with data and permissions separated by organization and event.
+
+The project connects the attendee journey with the work of cashiers, bar staff, door staff, and organizers, including wristband-based interactions and event-specific balances.
+
+## Key Features
+
+- **Organizer Dashboard**: Event setup, catalogs, staff, operational permissions, sales, and reports.
+- **Attendee App**: Account access and flows for event balances, wristbands, and membership credentials.
+- **Mobile POS**: Staff access by event and PIN, role-specific screens, cash top-ups, and sales whose totals are recalculated by the server.
+- **NFC Workflows**: Wristband reading and interactive authentication implemented across the API and mobile clients, with full physical-flow validation still pending.
+- **Event Balances**: Separate balances per event, transaction history, controlled state changes, and audit records.
+- **Venue Memberships**: Manual monthly enrollment and renewal, permanent credentials, temporary QR codes, and visit and capacity controls under validation.
+- **Guided Onboarding**: Interactive web and native mobile tours, with layouts reviewed across phone and desktop sizes.
+
+## Technologies Used
+
+- **Next.js, React & Tailwind CSS** for the organizer dashboard.
+- **Expo & React Native** for the attendee and POS apps.
+- **Hono, TypeScript, PostgreSQL, Drizzle ORM & Redis** for the backend.
+- **Astro** for the landing page.
+- **pnpm, Turborepo, Docker & GitHub Actions** for the shared workspace and delivery workflow.
+
+## Challenges and Learnings
+
+The main challenge is coordinating balances, staff permissions, wristband interactions, and event state across web and mobile. Server-side calculations and transaction controls keep clients aligned, while separate attendee and staff experiences make each workflow easier to use.
+
+Recent work includes responsive layouts, native onboarding guides, subscription flows, recovery from interrupted operations, and local backup restoration checks.
+
+## Current Status
+
+FiestaPass is a technical MVP under active validation. Physical wristband reading has been checked through the PIN step; the complete authenticated NFC workflow and the latest integrated build still need deployment and device validation. Real banking integration and fully offline operation remain pending. The platform is not yet approved for handling real money or controlling physical access in production.

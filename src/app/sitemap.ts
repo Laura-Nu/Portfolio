@@ -4,7 +4,7 @@ import { baseURL, routes as routesConfig } from "@/resources";
 export const dynamic = "force-static";
 
 export default async function sitemap() {
-  const researchs = getPosts(["src", "app", "research", "posts"]).map((post) => ({
+  const researchs = getPosts(["src", "app", "research", "papers"]).map((post) => ({
     url: `${baseURL}/research/${post.slug}`,
     lastModified: post.metadata.publishedAt,
   }));

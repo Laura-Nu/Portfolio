@@ -52,6 +52,11 @@ export default function Post({ post, thumbnail, direction }: PostProps) {
               {post.metadata.tag}
             </Text>
           )}
+          {post.metadata.summary && (
+            <Text variant="body-default-s" onBackground="neutral-weak">
+              {post.metadata.summary}
+            </Text>
+          )}
         </Column>
       </Row>
     </Card>

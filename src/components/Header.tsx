@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 
 import { Fade, Flex, Line, Row, ToggleButton } from "@once-ui-system/core";
 
-import { routes, display, person, about, work } from "@/resources";
+import { routes, display, person, about, work, research } from "@/resources";
 import { ThemeToggle } from "./ThemeToggle";
 import styles from "./Header.module.scss";
 
@@ -100,7 +100,7 @@ export const Header = () => {
               )}
 
               {/* Research */}
-              {/*routes["/research"] && (
+              {routes["/research"] && (
                 <>
                   <Row s={{ hide: true }}>
                     <ToggleButton
@@ -114,11 +114,12 @@ export const Header = () => {
                     <ToggleButton
                       prefixIcon="book"
                       href="/research"
+                      aria-label={research.label}
                       selected={pathname.startsWith("/research")}
                     />
                   </Row>
                 </>
-              )*/}
+              )}
 
               {display.themeSwitcher && (
                 <>

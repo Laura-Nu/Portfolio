@@ -7,7 +7,7 @@ const person: Person = {
   name: `Laura Nuñez`,
   role: "Computer Systems Engineer",
   avatar: "/images/avatar.png",
-  email: "lau.nunez@outlook.es",
+  email: "nunez.lau15@gmail.com",
   phone: "+591 75992287",
   location: "Bolivia - Cochabamba",
   languages: ["English", "Spanish"],
@@ -24,7 +24,7 @@ const social: Social = [
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/in/maria-laura-nu%C3%B1ez-jaillita-8a3b87311/",
+    link: "https://www.linkedin.com/in/maria-laura-nunez-jaillita/",
   },
   {
     name: "Credly",
@@ -92,9 +92,9 @@ const about: About = {
     display: true,
   },
   document: {
-    display: false,
-    link: "/docs/CV_Laura_Nuñez.pdf",
-    label: "Download CV (PDF version)",
+    display: true,
+    link: "/docs/CV_Maria_Laura_Nunez_ES.pdf",
+    label: "Download CV (Spanish · 1 page)",
   },
   intro: {
     display: true,
@@ -142,23 +142,23 @@ const about: About = {
             and scientific writing.
           </>,
           <>
-            Co-authored one paper published in IEEE Latin America Conference, two
-            accepted papers awaiting publication at the INATEL International Conference,
-            and one manuscript currently under peer review.
+            Author and co-author of three published papers at IEEE LA-CCI and
+            INCITEL, and first author of the Tessera paper accepted and presented
+            at HRFEST Robotics 2026, currently in press.
           </>,
         ],
       },
       {
         company: "DocIA",
         timeframe: "Apr 2025 – Present",
-        role: "Software Engineer",
+        role: "Chief Technology Officer & Development Lead",
         achievements: [
-          <>Led development of backend services in Node.js + Supabase.</>,
-          <>Integrated Flutter mobile client with Firestore and Huawei Cloud.</>,
+          <>Developing docIA V2 as a multiplatform digital clinic with Flutter for web and Android, backed by NestJS and PostgreSQL.</>,
+          <>Connecting clinical records, appointments, telemedicine, and role-based care workflows while preserving the original biometric circuit and Firebase monitoring prototype as the V1 milestone.</>,
         ],
       },
       {
-        company: "UMA",
+        company: "Centro de Producción UMA — Academic Collaboration",
         timeframe: "Feb 2024 – Present",
         role: "Full-Stack Developer",
         achievements: [
@@ -168,11 +168,11 @@ const about: About = {
       },
       {
         company: "Universidad del Valle",
-        timeframe: "Mar 2024 – Jun 2025",
+        timeframe: "First semesters of 2024 and 2025",
         role: "Teaching Assistant – Computer Science Fundamentals",
         achievements: [
           <>Prepared weekly reports and classes for the subject.</>,
-          <>Guided students in consultations and exercises on derivatives, integrals, and function analysis.</>,
+          <>Supported students with programming exercises, computing fundamentals, and problem solving.</>,
         ],
       },
     ],
@@ -190,8 +190,9 @@ const about: About = {
             </p>
             <ul style={{ margin: "6px 0", paddingLeft: "20px", lineHeight: "1.6" }}>
               <li>Graduated Computer Systems Engineer</li>
-              <li>GPA: 85.7</li>
-              <li>2022 – 2026</li>
+              <li>GPA: 87.5/100</li>
+              <li>2022 – July 2026</li>
+              <li>National professional degree issued in September 2026</li>
             </ul>
           </div>
         ),
@@ -221,10 +222,12 @@ const about: About = {
         description: (
           <ul style={{ margin: 0, paddingLeft: "20px" }}>
             <li>ReactJS</li>
+            <li>Next.js</li>
             <li>ASP.NET Core</li>
             <li>Bootstrap</li>
             <li>Flutter</li>
             <li>Node.js</li>
+            <li>NestJS / Fastify</li>
             <li>Android Studio</li>
             <li>Unity</li>
           </ul>
@@ -239,6 +242,8 @@ const about: About = {
             <li>Firebase</li>
             <li>MongoDB</li>
             <li>PostgreSQL</li>
+            <li>Redis</li>
+            <li>Supabase</li>
             <li>Oracle DB</li>
           </ul>
         ),
@@ -257,6 +262,9 @@ const about: About = {
         description: (
           <ul style={{ margin: 0, paddingLeft: "20px" }}>
             <li>Git</li>
+            <li>GitHub Actions / CI/CD</li>
+            <li>Docker</li>
+            <li>Linux / Ubuntu</li>
             <li>Trello</li>
             <li>Linear</li>
             <li>Figma</li>
@@ -268,7 +276,7 @@ const about: About = {
         description: (
           <ul style={{ margin: 0, paddingLeft: "20px" }}>
             <li>Spanish (native)</li>
-            <li>English (intermediate)</li>
+            <li>English (upper-intermediate · B2)</li>
           </ul>
         ),
       },
@@ -302,6 +310,10 @@ const about: About = {
               and potential impact in digital healthcare through artificial intelligence.
             </li>
             <li>
+              DocIA: UPSA acceleration program winner, ElevateU scholarship,
+              and UNIVALLE technological innovation recognition (2025).
+            </li>
+            <li>
               Second Place in Bolivia's Plurinational Science and Technology Awards
               (Environmental Category) for Sentinel AI.
             </li>
@@ -328,11 +340,11 @@ const about: About = {
 
 const research: Research = {
   path: "/research",
-  label: "Research",
-  title: "Writing about design and tech...",
-  description: `Read what ${person.name} has been up to recently`,
-  // Create new research posts by adding a new .mdx file to app/research/posts
-  // All posts will be listed on the /research route
+  label: "Papers",
+  title: "Papers & Publications",
+  description: `Selected publications and conference papers by ${person.name} in applied AI, IoT, digital health, and verifiable credentials.`,
+  // Add paper summaries to src/app/research/papers.
+  // Keep publication venue, year, authorship, and status explicit in each entry.
 };
 
 const work: Projects = {

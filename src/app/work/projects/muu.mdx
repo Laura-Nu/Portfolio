@@ -1,0 +1,46 @@
+---
+title: "muu - Livestock & Agricultural Management"
+publishedAt: "2026-12-29"
+summary: "Farm management platform combining livestock and crop records, GPS collar integration, maps, operational alerts, and Clarabella, a permission-aware field assistant."
+images:
+  - "/images/projects/muu/cover.svg"
+team:
+  - name: "Laura Nuñez"
+    role: "Full Stack Developer"
+    avatar: "/images/avatar.png"
+    linkedIn: "https://www.linkedin.com/in/maria-laura-nunez-jaillita/"
+---
+
+## Overview
+
+muu brings livestock, agriculture, and day-to-day farm operations into one web platform. Developed within BLOKIS, it connects animal and crop records with maps, tasks, alerts, team permissions, and Clarabella, an assistant that works with the records a user is authorized to access.
+
+The platform also includes a GPS collar integration pipeline. Its field validation remains a distinct milestone from the management features already implemented in the application.
+
+## Key Features
+
+- **Livestock Management**: Animal profiles and private photos, herds, health and reproduction records, weighing, inventory, and milk production.
+- **Agricultural Management**: Plots, campaigns, field work, inputs, crop monitoring, sales, machinery, and rotation records.
+- **Maps and Monitoring**: Property zones, collar positions, operational alerts, and authorized WebSocket updates.
+- **Team Workflows**: Tasks and access controls by organization, property, role, and type of work.
+- **Clarabella Assistant**: Search authorized records, review an animal's history, compare production across periods, and return references to the underlying records.
+- **Confirmed Actions**: Prepare structured record proposals for user review; saving uses the application's existing validation and permission checks.
+
+## Technologies Used
+
+- **Next.js, React & TypeScript** for the web application.
+- **Fastify & Drizzle ORM** for the API and data access.
+- **PostgreSQL, PostGIS & TimescaleDB** for operational, geographic, and time-series data.
+- **ChirpStack, NATS & WebSockets** for the collar telemetry pipeline and interface updates.
+- **Gemini / Cloudflare Workers AI Adapters** alongside a local assistant engine for basic queries.
+- **Docker** for reproducible local environments and deployment packaging.
+
+## Challenges and Learnings
+
+The main challenge is combining farm records, geographic information, and device events without losing the context of each property. Permission checks apply to both operational screens and assistant queries, and proposed changes require confirmation before they are saved.
+
+The work also separates what a device actually reports from what the interface could display: the current collar uplink provides GPS, while other readings require supported device events or future hardware work.
+
+## Current Status
+
+The management platform and assistant workflows are implemented, with local validation and deployment preparation documented. The complete collar-to-dashboard pipeline still requires a field test with real hardware and connectivity, and producer validation in Beni remains pending. AI providers and notification delivery require environment-specific checks; subscription settlement is currently simulated rather than connected to a real payment gateway.

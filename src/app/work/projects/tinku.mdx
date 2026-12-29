@@ -1,7 +1,7 @@
 ---
-title: "Tinku - Corporate Benefits & Wellness Platform"
-publishedAt: "2026-09-30"
-summary: "Web platform for managing corporate wellness, health benefits, insurance services, and employee support programs."
+title: "Tinku - Local Discovery & Marketplace"
+publishedAt: "2026-12-29"
+summary: "Flutter app, web dashboard, and API connecting local businesses, tourism, events, and a marketplace with Tinkus, orders, and QR pickup."
 images:
   - "/images/projects/tinku/cover-01.png"
   - "/images/projects/tinku/tinku_app_demo.mp4"
@@ -9,32 +9,40 @@ team:
   - name: "Laura Nuñez"
     role: "Freelance Full Stack Developer"
     avatar: "/images/avatar.png"
-    linkedIn: "https://www.linkedin.com/in/maria-laura-nu%C3%B1ez-jaillita-8a3b87311/"
-link: "https://tinku.doc-ia.cloud/"
+    linkedIn: "https://www.linkedin.com/in/maria-laura-nunez-jaillita/"
+link: "https://tinku-web.vercel.app"
 ---
 
 ## Overview
 
-Tinku is a corporate benefits and wellness platform designed to help companies manage health, insurance, and employee support services from a unified digital experience.
+Tinku connects people with local businesses, services, events, and tourist destinations. The platform combines an Android app built with Flutter, a public website and management dashboard, and a shared backend for discovery, commerce, and day-to-day business operations.
+
+Visitors can explore public content without an account. Customers, business partners, warehouse operators, registrars, and administrators each have workflows suited to their responsibilities.
 
 ## Key Features
 
-- **Corporate Benefits Management**: Centralized flows for wellness, health, and protection services.
-- **Responsive Web Experience**: Interfaces adapted for users reviewing plans, benefits, and service information.
-- **Operational Support**: Structure prepared for quote requests, service visibility, and business follow-up.
-- **Deployment Ready**: Published as a production web platform with a public client-facing URL.
+- **Local Discovery**: Search businesses and services by category, location, ratings, and reviews; explore tourism by interests and tags, with maps and transport routes.
+- **Business Profiles**: Manage opening hours, contact information, media, promotions, and products, with review and ownership-claim workflows.
+- **Events and Reservations**: Publish events, manage availability, and issue tickets with QR validation and duplicate-scan rejection.
+- **Marketplace and Logistics**: Publish stock, buy products, track orders, coordinate shops and warehouses, and confirm pickup with the buyer's QR or code.
+- **Tinku Wallet**: Internal credits, transaction history, packages, subscriptions, charges, rewards, and refunds, with server-side validation.
+- **Management and Analytics**: Role-based dashboards, business metrics, content approval, registrar teams, notifications, and interactive onboarding guides.
+- **Public Links**: Share published businesses, events, destinations, and products through links and QR codes that open in the app or on the web.
 
 ## Technologies Used
 
-- **React / Next.js**
-- **TypeScript**
-- **Responsive UI**
-- **Cloud Deployment**
+- **Flutter & Dart** for the Android app.
+- **Next.js, React & TypeScript** for the website and management dashboard.
+- **Node.js, PostgreSQL & PostGIS** for the API and location-aware data.
+- **Shared Data Contracts** for consistent validation and financial flows across clients.
+- **GitHub Actions, Vercel & VPS Deployment** for coordinated API, web, and signed APK releases.
 
 ## Challenges and Learnings
 
-The main challenge was organizing a service-heavy experience into a clear, trustworthy interface that communicates benefits quickly while keeping the platform maintainable and scalable.
+The central challenge is keeping discovery, payments, inventory, reservations, and pickup consistent across the app and dashboard. The API owns permissions, stock reservations, charges, and state transitions, while shared contracts keep the clients aligned. Guided tours and task-focused screens help make these workflows understandable for each role.
 
 ## Outcome
 
-Tinku became a digital platform for presenting and managing corporate wellness and protection services, supporting business users with a polished and accessible web experience.
+Tinku has evolved into a connected platform for local discovery and commerce, with an Android app, management dashboard, and shared API. Its current scope includes the journey from finding a business or event to purchasing, reserving, and collecting an order.
+
+Automatic bank cashout, fiscal invoicing, and live vehicle tracking remain outside the current operational scope. External payment and notification services depend on configuration and validation in the target environment.

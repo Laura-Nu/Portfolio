@@ -1,4 +1,4 @@
-import { Column, Heading } from "@once-ui-system/core/components";
+import { Column, Heading, SmartLink, Text } from "@once-ui-system/core/components";
 import { Meta, Schema } from "@once-ui-system/core/modules";
 import { Posts } from "@/components/research/Posts";
 import { baseURL, research, person } from "@/resources";
@@ -29,16 +29,21 @@ export default function Research() {
           image: `${baseURL}${person.avatar}`,
         }}
       />
-      <Heading marginBottom="l" variant="heading-strong-xl" marginLeft="24">
-        {research.title}
-      </Heading>
-      <Column fillWidth flex={1} gap="40">
-        <Posts range={[1, 1]} thumbnail />
-        <Posts range={[2, 3]} columns="2" thumbnail direction="column" />
-        <Heading as="h2" variant="heading-strong-xl" marginLeft="l">
-          Earlier posts
+      <Column paddingX="l" gap="16" marginBottom="l">
+        <Heading as="h1" variant="heading-strong-xl">
+          {research.title}
         </Heading>
-        <Posts range={[4]} columns="2" />
+        <Text variant="body-default-m" onBackground="neutral-weak">
+          Selected work in applied AI, IoT, digital health, and verifiable credentials.
+          Three published papers at IEEE LA-CCI and INCITEL, plus a paper accepted
+          and presented at HRFEST Robotics 2026, currently in press.
+        </Text>
+        <SmartLink href="https://orcid.org/0009-0006-3400-1353" suffixIcon="arrowUpRightFromSquare">
+          View ORCID profile
+        </SmartLink>
+      </Column>
+      <Column fillWidth flex={1} gap="40">
+        <Posts columns="2" direction="column" />
       </Column>
     </Column>
   );

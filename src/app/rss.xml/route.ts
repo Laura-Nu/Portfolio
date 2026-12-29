@@ -4,7 +4,7 @@ import { baseURL, research, person } from "@/resources";
 export const dynamic = "force-static";
 
 export function GET() {
-  const posts = getPosts(["src", "app", "research", "posts"]);
+  const posts = getPosts(["src", "app", "research", "papers"]);
 
   const sortedPosts = posts.sort((a, b) => {
     return new Date(b.metadata.publishedAt).getTime() - new Date(a.metadata.publishedAt).getTime();

@@ -188,13 +188,13 @@ const schema: SchemaConfig = {
   type: "Person",
   name: "Laura Nuñez",
   description: home.description,
-  email: "lau.nunez@outlook.es",
+  email: "nunez.lau15@gmail.com",
 };
 
 // social links
 const sameAs: SameAsConfig = {
   threads: "https://www.threads.com/@once_ui",
-  linkedin: "https://www.linkedin.com/company/once-ui/",
+  linkedin: "https://www.linkedin.com/in/maria-laura-nunez-jaillita/",
   discord: "https://discord.com/invite/5EyAQ4eNdS",
 };
 

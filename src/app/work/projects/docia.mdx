@@ -1,43 +1,72 @@
 ---
-title: "DocIA - Health Monitoring Mobile App"
-publishedAt: "2025-08-01"
-summary: "Mobile app for health monitoring with biometric sensors, family tracking, and hospital recommendations."
+title: "docIA V2 - Multiplatform Digital Clinic"
+publishedAt: "2026-12-29"
+summary: "Version 2 of docIA: a Flutter app for web and Android with clinical records, appointments, telemedicine, and role-based care, building on the original biometric circuit."
 images:
-  - "/images/projects/docia/cover-01.png"
-  - "/images/projects/docia/cover-02.png"
-  - "/images/projects/docia/video-01.mp4"
+  - "/images/projects/docia/cover-v2.svg"
 team:
   - name: "Laura Nuñez"
     role: "Full-Stack Developer, Git Master, DBA Master"
     avatar: "/images/avatar.png"
-    linkedIn: "https://www.linkedin.com/in/maria-laura-nu%C3%B1ez-jaillita-8a3b87311/"
+    linkedIn: "https://www.linkedin.com/in/maria-laura-nunez-jaillita/"
   - name: "Mishel Bravo"
     role: "AI Integration Specialist - Backend Developer"
     avatar: "/images/mishel.png"
     linkedIn: "https://www.linkedin.com/in/bravo-almendras-mishel/"
-link: "https://doc-ia.cloud/"
+link: "https://doc-ia.netlify.app"
 ---
 
 ## Overview
 
-DocIA allows users to register health information and connect with biometric sensors (oxygen saturation, heart rate, temperature). It also provides family health monitoring, medical video calls, and a chatbot suggesting the most suitable hospital based on symptoms.
+docIA is now in **Version 2**, focused on a multiplatform digital clinic. A shared Flutter application for **web and Android** connects patients, families, healthcare professionals, and operational teams through a common clinical and service backend.
+
+This second stage builds on the original work. **Version 1 established the biometric circuit and health-monitoring prototype**; Version 2 expands the software experience around access to care, continuity of information, and coordination between roles.
+
+## Version 1 - Biometric Circuit and Monitoring
+
+The first version combined a physical circuit and biometric sensors for oxygen saturation, heart rate, and temperature with a Flutter app and Firebase for real-time data. It also explored family monitoring, medical video calls, and conversational guidance for finding care.
+
+The circuit, device integration, and real-time data work remain an important milestone in the project. The photos and demo from that stage are preserved below as **Version 1 documentation**. They show the original prototype; they do not represent the current V2 interface or a newly validated hardware integration.
+
+![docIA Version 1: original biometric circuit and sensor prototype](/images/projects/docia/cover-01.png)
+
+![docIA Version 1: additional view of the original prototype](/images/projects/docia/cover-02.png)
+
+<Media src="/images/projects/docia/video-01.mp4" alt="docIA Version 1 prototype demonstration" aspectRatio="16 / 9" />
+
+## Version 2 - Multiplatform Digital Clinic
+
+The current focus is the application and its clinical workflows, using one Flutter codebase for browser and Android experiences. The backend has evolved to NestJS and PostgreSQL, with domain-based architecture, permission checks, controlled access to files, and auditable operations.
 
 ## Key Features
 
-- **Biometric Sensor Integration**: Real-time data tracking.  
-- **Conversational Chatbot**: Symptom-based hospital recommendations.  
-- **Medical Video Calls**: Direct patient-doctor communication.  
-- **Family Monitoring**: Shared dashboards for relatives.  
+- **Patient and Family Profiles**: Personal and clinical information, allergies, medical history, authorized relatives, and dependents.
+- **Clinical Records**: A care timeline with vital signs, clinical notes, diagnoses, prescriptions, studies, referrals, and follow-up.
+- **Appointments and Telemedicine**: Professional directory, availability, consultation scheduling, and integration with Google Meet for remote care.
+- **AI-Assisted Guidance**: Conversational orientation connected to the care experience, with human and clinical workflows alongside it.
+- **Care Operations**: Emergency coordination, home services, deliveries, incidents, and staff shifts, with capabilities exposed according to role and permissions.
+- **Administration**: Professional applications and document review, service catalogs, partner organizations, benefits, payments, notifications, and audit history.
+- **Adapted Experiences**: Patient, professional, operations, and administration interfaces sharing the same application and API.
 
 ## Technologies Used
 
-- **Flutter & Dart**  
-- **Firebase (Realtime DB & Storage)**  
+- **V2 App**: Flutter & Dart for web and Android.
+- **V2 Backend**: NestJS, Fastify, TypeScript, and PostgreSQL, with a hexagonal architecture organized by domain.
+- **Access and Traceability**: Role-based permissions, revocable sessions, protected clinical files, and audit events.
+- **Integrations**: OpenAI, Google Meet/Workspace, Maps, Stripe, email, and push notifications, enabled according to environment configuration.
+- **Delivery**: React landing page, GitHub Actions, Netlify for web and landing, and a VPS for the API and signed Android APK.
+- **V1 Foundation**: Biometric circuit, Flutter, and Firebase Realtime Database & Storage.
 
 ## Challenges and Learnings
 
-The main challenge was integrating biometric devices with consistent real-time data flow, solved through Firebase’s real-time features.
+Version 1 focused on moving sensor readings reliably from the circuit into the application. Version 2 broadens that challenge: clinical data, appointments, family access, professional actions, and operational services must stay consistent across platforms while respecting each user's permissions.
+
+The work now centers on shared workflows, responsive interfaces, backend authorization, and traceable changes, while keeping the hardware prototype documented as the foundation of the project.
 
 ## Outcome
 
-DocIA became a comprehensive health platform, combining AI, telemedicine, and real-time monitoring.
+docIA has progressed from a biometric monitoring prototype to a broader digital clinic under active development. **V2 is the current software direction; V1 remains the documented circuit and monitoring milestone.**
+
+Web and Android share the current application. Other platform releases, live external-provider validation, and a new end-to-end integration of the original circuit with V2 are separate milestones, rather than capabilities implied by the first prototype.
+
+[Explore the current application](https://app-docia.netlify.app)

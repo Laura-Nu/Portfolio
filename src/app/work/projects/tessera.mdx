@@ -1,0 +1,46 @@
+---
+title: "Tessera - Verifiable Academic Credentials"
+publishedAt: "2026-12-29"
+summary: "Academic credential platform with non-transferable blockchain certificates, public QR verification, course enrollment, and an editable certificate template workflow."
+images:
+  - "/images/projects/tessera/cover.svg"
+team:
+  - name: "Laura Nuñez"
+    role: "Full Stack Developer"
+    avatar: "/images/avatar.png"
+    linkedIn: "https://www.linkedin.com/in/maria-laura-nunez-jaillita/"
+---
+
+## Overview
+
+Tessera is an academic credential platform developed with the Tessera team at BLOKIS. Institutions issue non-transferable certificates, and recipients or third parties can verify them publicly without creating an account.
+
+The platform brings together course enrollment, certificate design, issuance, and verification, with separate experiences for platform administrators, institutions, teachers, and students.
+
+## Key Features
+
+- **Verifiable Credentials**: Soulbound certificates with institution attribution and public verification by identifier, PDF, or QR code.
+- **Template Editor**: Import PDF, PNG, or JPG files, edit selectable PDF text, and add recipient, course, date, and custom variables. Scanned text remains part of the background.
+- **Personalized Issuance**: Fill certificate variables from recipient data and CSV fields, with images and metadata pinned before issuance.
+- **Course Management**: Enrollment and private course access by code, authorized by the API.
+- **Role-Based Dashboards**: Dedicated workflows for institutions, teachers, students, and platform administration.
+- **Multiple Test Networks**: Original credentials on Polygon Amoy and visible replicas on Avalanche Fuji, with separate retry tracking for replicas.
+- **Integrations**: Scoped API keys, signed webhooks, and an English/Spanish interface with some institution and teacher translations still pending.
+
+## Technologies Used
+
+- **Next.js, React & TypeScript** for the web application.
+- **Fastify, Drizzle ORM & PostgreSQL** for the backend and persistence.
+- **Solidity & Foundry** for non-transferable certificate contracts.
+- **IPFS / Arweave** for credential assets and metadata.
+- **BullMQ** for background issuance and retry workflows.
+
+## Challenges and Learnings
+
+The key challenge is making a verifiable certificate usable as a credential: the issuer must be identifiable, the image and metadata must resolve, and verification must be understandable to someone outside the platform. Pinning assets before issuance and tracking replicas independently helps preserve the original credential when a secondary network operation fails.
+
+The template editor also balances fidelity to imported documents with editable text and recipient-specific fields, without treating scanned images as recognized text.
+
+## Current Status
+
+Tessera connects template creation, enrollment, issuance, and public verification in one product. Blockchain deployments are currently on **test networks**, including Polygon Amoy and Avalanche Fuji; there is no mainnet release.

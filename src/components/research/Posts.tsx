@@ -17,7 +17,7 @@ export function Posts({
   exclude = [],
   direction,
 }: PostsProps) {
-  let allResearchs = getPosts(["src", "app", "research", "posts"]);
+  let allResearchs = getPosts(["src", "app", "research", "papers"]);
 
   // Exclude by slug (exact match)
   if (exclude.length) {
