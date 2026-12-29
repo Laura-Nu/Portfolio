@@ -153,7 +153,7 @@ const about: About = {
         timeframe: "Apr 2025 – Present",
         role: "Chief Technology Officer & Development Lead",
         achievements: [
-          <>Developing docIA V2 as a multiplatform digital clinic with Flutter for web and Android, backed by NestJS and PostgreSQL.</>,
+          <>Developing DocIA V2 as a multiplatform digital clinic with Flutter for web and Android, backed by NestJS and PostgreSQL.</>,
           <>Connecting clinical records, appointments, telemedicine, and role-based care workflows while preserving the original biometric circuit and Firebase monitoring prototype as the V1 milestone.</>,
         ],
       },
